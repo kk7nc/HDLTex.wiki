@@ -3,12 +3,14 @@
 '''Hierarchical Deep Learning for Text Classification (HDLTex)''' is the [[machine learning]] task with the "hierarchical labeled" data (a classification or categorization). Since the examples given to the learner are hierarchical labeled, the evaluation  is based on the accuracy or [[F1-measure]] based on multi level of the model hierarchy. This model have been used for text classification, as in HDLTex: Hierarchical Deep Learning for Text Classification where HDLTex employs stacks of deep learning architectures to provide specialized understanding at each level of the document hierarchy.
 
 Approaches as part of HDLTex include:
+***
+
 
 * [[convolution neural network]]
 * [[recurrent neural network]]
 * [[Deep neural network]]
 
-== Hierarchical Deep Learning  ==
+**Hierarchical Deep Learning**
 
 The primary contribution of this technique is [[hierarchical classification]]<ref>Kowsari, K., Brown, D. E., Heidarysafa, M., Meimandi, K. J., Gerber, M. S., & Barnes, L. E. (2017). Hdltex: Hierarchical deep learning for text classification. [https://arxiv.org/abs/1709.08267 arXiv preprint arXiv:1709.08267].</ref> of [[documents]]. A traditional [[multi-class classification]] technique can work well for a limited number classes, but performance drops with increasing number of [[classes]], as is present in hierarchically organized documents. Many techniques works on Hierarchical Attention for text classification<ref>Yang, Z., Yang, D., Dyer, C., He, X., Smola, A. J., & Hovy, E. H. (2016). [http://www.aclweb.org/anthology/N16-1174 Hierarchical Attention Networks for Document Classification]. In HLT-NAACL (pp. 1480-1489).</ref>. In hierarchical deep learning model, this problem is solved by creating [[architectures]] that specialize [[deep learning]] approaches for their level of the document hierarchy. The structure of Hierarchical Deep Learning for Text (HDLTex) architecture for each deep learning model is as follows:
 * [[convolution neural network]]
@@ -26,8 +28,6 @@ The primary contribution of this technique is [[hierarchical classification]]<re
 * [[Document classification]]
 * [[classification]]
 
-== Notes ==
-{{reflist}}
 
 == Further reading ==
 * LeCun, Y., Bengio, Y., & Hinton, G. (2015). [https://www.nature.com/articles/nature14539 Deep learning]. Nature, 521(7553), 436-444.
@@ -39,3 +39,5 @@ The primary contribution of this technique is [[hierarchical classification]]<re
 [[Category:supervised learning]]
 [[Category:Deep Learning]]
 [[Category:Machine learning]]
+
+***
