@@ -18,7 +18,7 @@ The primary contribution of this technique is [[hierarchical classification]]<re
 * [[Deep neural network]]
 [[File:HDLTex.jpg|thumb|HDLTex: Hierarchical Deep Learning for Text Classification]]
 
-== Method of moments ==
+**Method of moments** 
 [[Document classification]] is an important problem to address, given the growing size of scientific literature and other document sets. When documents are organized hierarchically, multi-class approaches are difficult to apply using traditional [[supervised learning]] methods. HDLTex combines multiple [[deep learning]] approaches to produce hierarchical classifications. The [[deep learning]] methods can provide improvements for document classification and that they provide flexibility to classify documents within a hierarchy. Hence, they provide extensions over current methods for document classification that only consider the multi-class problem. The methods described as HDLTex can improved in multiple ways. Additional training and testing with other hierarchically structured document data sets will continue to identify architectures that work best for these problems. Also, it is possible to extend the hierarchy to more than two levels to capture more of the complexity in the hierarchical classification. For example, if keywords are treated as ordered then the hierarchy continues down multiple levels. HDLTex can also be applied to [[unlabeled]] ([[unsupervised]]) documents, such as those found in [[news]] or other media outlets.
 
 
@@ -29,7 +29,7 @@ The primary contribution of this technique is [[hierarchical classification]]<re
 * [[classification]]
 
 
-== Further reading ==
+**Further reading** 
 * LeCun, Y., Bengio, Y., & Hinton, G. (2015). [https://www.nature.com/articles/nature14539 Deep learning]. Nature, 521(7553), 436-444.
 * Deng, Li, and Dong Yu. "[http://ftp.nowpublishers.com/article/Details/SIG-039 Deep learning: methods and applications.]" Foundations and Trends® in Signal Processing 7.3–4 (2014): 197-387.
 *Schmidhuber, J. (2015). [http://www.sciencedirect.com/science/article/pii/S0893608014002135 Deep learning in neural networks: An overview.] Neural networks, 61, 85-117.
