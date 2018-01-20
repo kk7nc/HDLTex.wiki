@@ -1,1 +1,1 @@
-Kowsari, K., Brown, D. E., Heidarysafa, M., Meimandi, K. J., Gerber, M. S., & Barnes, L. E. (2017). Hdltex: Hierarchical deep learning for text classification. _Machine Learning and Applications, 2017. ICMLA 2017. 16thInternational Conference on. IEEE, 2007.._
+Kowsari, K., Brown, D. E., Heidarysafa, M., Meimandi, K. J., Gerber, M. S., & Barnes, L. E. (2017). [HDLTex: Hierarchical Deep Learning for Text Classification](https://arxiv.org/abs/1709.08267). _Machine Learning and Applications, 2017. ICMLA 2017. 16thInternational Conference on. IEEE, 2007.._
