@@ -1,3 +1,8 @@
+[![license](http://kowsari.net/HDLTex_DOI.svg?maxAge=2592000)](https://doi.org/10.1109/ICMLA.2017.0-134)
+[![license](https://travis-ci.org/kk7nc/HDLTex.svg?branch=master)](https://travis-ci.org/kk7nc/HDLTex)
+[![license](https://img.shields.io/badge/arXiv-1709.08267-red.svg?style=flat)](https://arxiv.org/abs/1709.08267)
+[![license](https://img.shields.io/github/license/mashape/apistatus.svg?maxAge=2592104)](https://github.com/kk7nc/HDLTex/blob/master/LICENSE)
+
 **[Hierarchical Deep Learning for Text Classification (HDLTex)](https://arxiv.org/abs/1709.08267)** is the [[machine learning]] task with the "hierarchical labeled" data (a classification or categorization). Since the examples given to the learner are hierarchical labeled, the evaluation  is based on the accuracy or [[F1-measure]] based on multi level of the model hierarchy. This model have been used for text classification, as in HDLTex: Hierarchical Deep Learning for Text Classification where HDLTex employs stacks of deep learning architectures to provide specialized understanding at each level of the document hierarchy.
 
 Approaches as part of HDLTex include:
